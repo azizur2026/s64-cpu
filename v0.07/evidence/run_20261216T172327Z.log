@@ -1,0 +1,371 @@
+vector_file: golden_vectors.json
+timestamp_utc: 20261216T172327Z
+FAIL reset_profile_halt (§7A §6.7) steps=1
+    MISMATCH: gpr R1 missing
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tadd_minus1_plus_minus1 (§4.2) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tadd_overflow_positive (§4.3 §4.2) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tneg_preserves_carry_clears_v (§4.2 §4.4) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tcmp_zero_minus_one (§4.5 §4.2) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL qand_known_q_true (§2.1) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL qres_resolves_known_kept (§2.3) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL qany_no_q (§2.4) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL qall_frozen_literal (§2.4) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL qall_all_q (§2.4) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL bal2state_inplace_atomic (§2.2) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tsts_a_mode_lane0 (§6.5) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tsts_s_mode_lane1 (§6.5) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tsts_s_mode_lane2_q (§6.5) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tsts_invalid_lane_minus1 (§6.5) steps=1
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL tsts_reserved_imm_nonzero (§6.5) steps=1
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL br3a_abstract_zero (§5.1) steps=1000
+    MISMATCH: step limit exceeded (possible infinite loop)
+FAIL br3q_abstract_lane_q (§5.1) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL ldt_mode_mismatch (§7.2) steps=1
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL ldt_negative_address (§7.1 §7.2) steps=1
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL stt_s_mode_source_ok (§7.2) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+    MISMATCH: memory 0 mismatch
+FAIL ldt_r0_destination_ignored (§3 §7.2) steps=2
+    MISMATCH: state fault_halt != running
+    MISMATCH: fault_code 3 != 0
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL reserved_register_code_trap (§6.2) steps=1
+    MISMATCH: gpr R1 missing
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing
+FAIL reserved_opcode_word_trap (§6.3) steps=1
+    MISMATCH: gpr R1 missing
+    MISMATCH: gpr R2 missing
+    MISMATCH: gpr R3 missing
+    MISMATCH: gpr R4 missing
+    MISMATCH: gpr R5 missing
+    MISMATCH: gpr R6 missing
+    MISMATCH: gpr R7 missing
+    MISMATCH: gpr R8 missing
+    MISMATCH: gpr R9 missing
+    MISMATCH: gpr R10 missing
+    MISMATCH: gpr R11 missing
+    MISMATCH: gpr R12 missing
+    MISMATCH: gpr R13 missing
+    MISMATCH: gpr R14 missing
+    MISMATCH: gpr R15 missing

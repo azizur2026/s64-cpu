@@ -1,0 +1,42 @@
+vector_file: golden_vectors.json
+timestamp_utc: 20261216T173241Z
+PASS reset_profile_halt (§7A §6.7) steps=1
+FAIL tadd_minus1_plus_minus1 (§4.2) steps=2
+    MISMATCH: state halted != running
+FAIL tadd_overflow_positive (§4.3 §4.2) steps=2
+    MISMATCH: state halted != running
+FAIL tneg_preserves_carry_clears_v (§4.2 §4.4) steps=2
+    MISMATCH: state halted != running
+FAIL tcmp_zero_minus_one (§4.5 §4.2) steps=2
+    MISMATCH: state halted != running
+FAIL qand_known_q_true (§2.1) steps=2
+    MISMATCH: state halted != running
+FAIL qres_resolves_known_kept (§2.3) steps=2
+    MISMATCH: state halted != running
+FAIL qany_no_q (§2.4) steps=2
+    MISMATCH: state halted != running
+FAIL qall_frozen_literal (§2.4) steps=2
+    MISMATCH: state halted != running
+FAIL qall_all_q (§2.4) steps=2
+    MISMATCH: state halted != running
+FAIL bal2state_inplace_atomic (§2.2) steps=2
+    MISMATCH: state halted != running
+FAIL tsts_a_mode_lane0 (§6.5) steps=2
+    MISMATCH: state halted != running
+FAIL tsts_s_mode_lane1 (§6.5) steps=2
+    MISMATCH: state halted != running
+FAIL tsts_s_mode_lane2_q (§6.5) steps=2
+    MISMATCH: state halted != running
+PASS tsts_invalid_lane_minus1 (§6.5) steps=1
+PASS tsts_reserved_imm_nonzero (§6.5) steps=1
+PASS br3a_abstract_zero (§5.1) steps=2
+PASS br3q_abstract_lane_q (§5.1) steps=2
+PASS ldt_mode_mismatch (§7.2) steps=1
+PASS ldt_negative_address (§7.1 §7.2) steps=1
+FAIL stt_s_mode_source_ok (§7.2) steps=2
+    MISMATCH: state halted != running
+    MISMATCH: memory 0 mismatch
+FAIL ldt_r0_destination_ignored (§3 §7.2) steps=2
+    MISMATCH: state halted != running
+PASS reserved_register_code_trap (§6.2) steps=1
+PASS reserved_opcode_word_trap (§6.3) steps=1
